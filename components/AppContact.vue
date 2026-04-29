@@ -59,7 +59,7 @@ async function handleSubmit() {
   </section>
   <footer class="footer">
     <div class="container footer-inner">
-      <span>© 2025 Alex. Built with Nuxt 3 + TypeScript.</span>
+      <span>© 2025 Sabeeh. Built with Nuxt 3 + TypeScript.</span>
       <span>Deployed on Vercel.</span>
     </div>
   </footer>
